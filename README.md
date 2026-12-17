@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://erickcardoso.dev">
-  <img src="https://erickcardoso.dev/assets/img/og.jpg" alt="Erick Cardoso, Engenheiro de Software — erickcardoso.dev" width="100%" />
+  <img src="assets/portfolio.jpg" alt="Print do portfólio erickcardoso.dev" width="100%" />
 </a>
 
 # Olá, eu sou o Erick Cardoso ⚡
@@ -53,10 +53,8 @@ Gosto de entender o problema, construir algo simples e confiável e entregar de 
 ### 🛠️ Linguagens e tecnologias
 
 <p>
-  <img alt="JavaScript, TypeScript, Python, Flask, React, Next.js, Node.js, HTML, CSS, Tailwind, MySQL, SQLite, Git, Docker, Three.js" src="https://skillicons.dev/icons?i=js,ts,python,flask,react,nextjs,nodejs,html,css,tailwind,mysql,sqlite,git,docker,threejs&theme=dark&perline=8" />
+  <img alt="JavaScript, TypeScript, Python, Flask, React, Next.js, Node.js, HTML, CSS, Tailwind, MySQL, SQLite, Git, Docker, Three.js, Claude Code" src="assets/stack.svg" />
 </p>
-
-<img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" />
 
 ---
 
